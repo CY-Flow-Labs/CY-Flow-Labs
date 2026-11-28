@@ -48,6 +48,12 @@ Geometry regression checks are available; AutoCAD/BricsCAD host validation is st
 
 [View source and usage →](https://github.com/CY-Flow-Labs/autolisp-pcap-diamond-electrode)
 
+### [Formbot Voron 2.4 R2 Ultra 300](https://github.com/CY-Flow-Labs/formbot-voron-2.4-r2-ultra-300)
+
+A bilingual build log for the Taiwan 110 V kit, covering assembly, Manta M8P V2.0 wiring, Cartographer homing checks and the first PLA print.
+
+台灣 110 V 套件的中英文組裝紀錄，包含機構組裝、Manta M8P V2.0 接線、Cartographer 歸零檢查與 PLA 首印實測。
+
 ## In development
 
 ### Cyclonic
