@@ -1,42 +1,27 @@
-<div align="center">
-
 # CY Flow Labs
 
-**Practical software for real-world workflows.**  
-為真實工作流程打造實用軟體。
+我自己組了一台 Voron，也寫了一個能在瀏覽器裡跑的 CNC 模擬器。這裡記錄我怎麼用 AI 協助設計、從試印找出問題，再把改動拿回機台驗證。
 
-[Projects](#featured-projects) · [About](#about) · [Contact](#contact)
+I build tools for CNC simulation and document what happens at the printer, from a first layer to a finished part.
 
-</div>
+**[看 Voron 實印紀錄](https://github.com/CY-Flow-Labs/formbot-voron-2.4-r2-ultra-300/blob/main/WORKFLOW.md) · [試玩 CNC 模擬器](https://cy-flow-labs.github.io/cnc-route-studio/?demo=fixture)**
 
-## About
+## Voron 2.4 · 讓舊手機接手縮時攝影
 
-We build focused, local-first tools for engineering and everyday workflows—currently across CNC simulation, experimental CAD automation and mobile applications.
+一盤黑色 ABS 印出手機架雙臂、消光罩與鎖座，機台記錄送絲 **29.957 m**。我把這筆數據和切片估重、試裝結果分開記，方便下一次改版時比對。
 
-我們專注於把複雜工作流程整理成清楚、可靠的本地優先工具，目前涵蓋 CNC 模擬、實驗性 CAD 自動化與行動應用。
+- [從組裝到首印 · Bilingual build log](https://github.com/CY-Flow-Labs/formbot-voron-2.4-r2-ultra-300) — Formbot Ultra 300、Klipper、Cartographer
+- [AI 輔助建模、排程與耗料 · Print workflow](https://github.com/CY-Flow-Labs/formbot-voron-2.4-r2-ultra-300/blob/main/WORKFLOW.md) — phone monitoring, time-lapse and filament records
 
-Our current open-source maintenance focus is **CNC Route Studio**. We publish source, track changes, review reported problems, and keep examples synthetic so contributors can reproduce issues without sharing production NC files.
+## CNC Route Studio · 快移會撞到夾具嗎？
 
-目前的開源維護重點是 **CNC Route Studio**：公開原始碼與版本變更，透過 Issues 收集可重現問題，並使用合成範例保護實際加工資料。
+在[互動範例](https://cy-flow-labs.github.io/cnc-route-studio/?demo=fixture)改第 4 行的高度，看看第 5 行的快移警告怎麼變。範例使用合成資料，不用上傳自己的加工檔。
 
-## Featured projects
+Compare two Fanuc-style programs and inspect toolpaths in 3D. Use this for education and preflight checks. Verify real setups independently.
 
-### [CNC Route Studio](https://github.com/CY-Flow-Labs/cnc-route-studio)
+[原始碼](https://github.com/CY-Flow-Labs/cnc-route-studio) · [English quick start](https://github.com/CY-Flow-Labs/cnc-route-studio/blob/main/QUICKSTART.md) · [Releases](https://github.com/CY-Flow-Labs/cnc-route-studio/releases) · [Tests](https://github.com/CY-Flow-Labs/cnc-route-studio/actions/workflows/ci.yml)
 
-An offline-first, Fanuc-style 3+1-axis CNC route simulator and program preflight tool.
-
-**Current public version: v1.15.0** · [CI](https://github.com/CY-Flow-Labs/cnc-route-studio/actions/workflows/ci.yml) · [Roadmap](https://github.com/CY-Flow-Labs/cnc-route-studio/blob/main/ROADMAP.md) · [Contributing](https://github.com/CY-Flow-Labs/cnc-route-studio/blob/main/CONTRIBUTING.md)
-
-離線優先的 Fanuc 類 3+1 軸 CNC 刀路模擬與程式預檢工具。
-
-- Compare two NC programs with dual-color 3D toolpaths
-- Inspect coordinate systems, tool offsets, macros, stock and fixtures
-- Flag travel, rapid-entry and collision risks before machine-side verification
-- Process imported NC programs locally in the browser
-
-[View source and setup guide →](https://github.com/CY-Flow-Labs/cnc-route-studio)
-
-### [AutoLISP PCAP Diamond Electrode Generator](https://github.com/CY-Flow-Labs/autolisp-pcap-diamond-electrode)
+## [AutoLISP PCAP Diamond Electrode Generator](https://github.com/CY-Flow-Labs/autolisp-pcap-diamond-electrode)
 
 **Experimental** · A parameterized AutoLISP tool for generating two-layer PCAP diamond electrodes, Ag fan-out, laser-isolation paths and FPC pin guides.
 
@@ -47,12 +32,6 @@ Geometry regression checks are available; AutoCAD/BricsCAD host validation is st
 點對點幾何已完成回歸比對；AutoCAD／BricsCAD 實機驗證仍在進行，不可直接用於量產或加工。
 
 [View source and usage →](https://github.com/CY-Flow-Labs/autolisp-pcap-diamond-electrode)
-
-### [Formbot Voron 2.4 R2 Ultra 300](https://github.com/CY-Flow-Labs/formbot-voron-2.4-r2-ultra-300)
-
-A bilingual build log for the Taiwan 110 V kit, covering assembly, Manta M8P V2.0 wiring, Cartographer homing checks and the first PLA print.
-
-台灣 110 V 套件的中英文組裝紀錄，包含機構組裝、Manta M8P V2.0 接線、Cartographer 歸零檢查與 PLA 首印實測。
 
 ## In development
 
